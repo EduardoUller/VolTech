@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LojaPC – Carrinho</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/carrinho.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__logo" onclick="window.location.href='index.html'" style="cursor:pointer">
+      <i class="fa-solid fa-shield-halved logo-icon"></i>
+      <span class="logo-text">LOJA<span class="logo-red">PC</span></span>
+    </div>
+    <nav class="header__nav">
+      <a href="index.html">Produtos</a>
+      <a href="#">PCs Prontos</a>
+      <a href="#">Peças</a>
+      <a href="#">Periféricos</a>
+      <a href="#">Suporte</a>
+    </nav>
+    <div class="header__search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Buscar (CPU, GPU, etc.)"/>
+    </div>
+    <div class="header__actions">
+      <button class="btn-icon"><i class="fa-regular fa-user"></i> Conta</button>
+      <button class="btn-icon"><i class="fa-regular fa-heart"></i></button>
+      <button class="btn-icon cart-btn">
+        <i class="fa-solid fa-cart-shopping"></i> Carrinho
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO DA PÁGINA DE CARRINHO -->
+  <div class="carrinho-page">
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Início</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span>Carrinho</span>
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="carrinho-titulo">
+      <h1>Carrinho</h1>
+      <span class="carrinho-badge" id="carrinhoCount">0 itens</span>
+    </div>
+    <p class="carrinho-sub">Confira os itens adicionados e prossiga para o pagamento.</p>
+
+    <!-- LAYOUT: itens (esquerda) + resumo (direita) -->
+    <div class="carrinho-layout">
+
+      <!-- LISTA DE ITENS -->
+      <div class="carrinho-itens" id="carrinhoItens">
+        <!-- Itens inseridos pelo JS -->
+        <div class="carrinho-vazio" id="carrinhoVazio">
+          <i class="fa-solid fa-box-open"></i>
+          <p>Seu carrinho está vazio</p>
+          <a href="index.html" class="btn-primary" style="text-decoration:none;padding:10px 24px;border-radius:8px">Ver produtos</a>
+        </div>
+      </div>
+
+      <!-- Botão continuar comprando -->
+      <button class="btn-continuar" onclick="window.location.href='index.html'">
+        <i class="fa-solid fa-arrow-left"></i> Continuar comprando
+      </button>
+
+      <!-- RESUMO DO PEDIDO -->
+      <div class="carrinho-resumo">
+        <h3>Resumo do pedido</h3>
+
+        <div class="resumo-linha">
+          <span id="resumoLabel">Subtotal (0 itens)</span>
+          <span id="resumoSubtotal">R$ 0,00</span>
+        </div>
+        <div class="resumo-linha">
+          <span>Descontos</span>
+          <span class="resumo-desconto">- R$ 0,00</span>
+        </div>
+        <div class="resumo-linha">
+          <span>Frete <i class="fa-regular fa-circle-question" style="font-size:11px"></i></span>
+          <span class="resumo-frete">Grátis</span>
+        </div>
+        <p class="resumo-cep">Entrega para: 89200-000 <a href="#">Alterar CEP</a></p>
+
+        <div class="resumo-total">
+          <span>Total</span>
+          <strong id="resumoTotal">R$ 0,00</strong>
+        </div>
+        <p class="resumo-parcelas" id="resumoParcelas">em até 12x de R$ 0,00 sem juros</p>
+
+        <button class="btn-finalizar">
+          Finalizar compra <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="btn-seguro">
+          <i class="fa-solid fa-shield-halved"></i> Compra 100% segura
+        </button>
+      </div>
+
+    </div>
+
+    <!-- BARRA DE BENEFÍCIOS -->
+    <div class="benefits" style="margin-top: 32px">
+      <div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Entrega rápida</strong><span>Receba em todo o Brasil</span></div></div>
+      <div class="benefit"><i class="fa-solid fa-shield-halved"></i><div><strong>Garantia LojaPC</strong><span>12 meses de garantia</span></div></div>
+      <div class="benefit"><i class="fa-solid fa-credit-card"></i><div><strong>Parcele em até 12x</strong><span>No cartão de crédito</span></div></div>
+      <div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Suporte especializado</strong><span>Atendimento gamers</span></div></div>
+    </div>
+
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/carrinho.js"></script>
+</body>
+</html>

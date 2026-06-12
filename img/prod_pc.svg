@@ -1,0 +1,30 @@
+<svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a4a8a" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="180" fill="#0a0a0a"/>
+  <ellipse cx="100" cy="90" rx="70" ry="60" fill="url(#glow)"/>
+  <!-- Gabinete corpo -->
+  <rect x="55" y="30" width="90" height="120" rx="4" fill="#111" stroke="#222" stroke-width="1.5"/>
+  <!-- Painel lateral vidro -->
+  <rect x="60" y="35" width="50" height="110" rx="2" fill="#0d1a2a" stroke="#1a3a5a" stroke-width="1" opacity="0.8"/>
+  <!-- RGB fan 1 -->
+  <circle cx="85" cy="70" r="18" fill="none" stroke="#0066ff" stroke-width="2.5" opacity="0.9"/>
+  <circle cx="85" cy="70" r="10" fill="none" stroke="#0044cc" stroke-width="1.5"/>
+  <circle cx="85" cy="70" r="4" fill="#0066ff" opacity="0.7"/>
+  <!-- RGB fan 2 -->
+  <circle cx="85" cy="110" r="18" fill="none" stroke="#0088ff" stroke-width="2.5" opacity="0.9"/>
+  <circle cx="85" cy="110" r="10" fill="none" stroke="#0066cc" stroke-width="1.5"/>
+  <circle cx="85" cy="110" r="4" fill="#0088ff" opacity="0.7"/>
+  <!-- RGB strip vermelho -->
+  <rect x="62" y="55" width="4" height="70" rx="2" fill="#ff2200" opacity="0.8"/>
+  <!-- Componentes internos -->
+  <rect x="118" y="45" width="22" height="35" rx="1" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+  <rect x="118" y="85" width="22" height="20" rx="1" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+  <!-- Frente gabinete -->
+  <rect x="140" y="35" width="4" height="110" rx="1" fill="#1a1a1a"/>
+  <rect x="142" y="60" width="1" height="60" fill="#333"/>
+</svg>
